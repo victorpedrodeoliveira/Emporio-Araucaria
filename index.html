@@ -9,7 +9,10 @@
 <body>
   <header class="topo">
     <div class="container topo-conteudo">
-      <a href="index.html" class="marca">Empório Araucária</a>
+      <a href="index.html" class="marca">
+        <span class="marca-icone" aria-hidden="true">EA</span>
+        <span>Empório Araucária</span>
+      </a>
       <nav aria-label="Navegação principal">
         <ul class="menu">
           <li><a href="index.html" class="ativo">Início</a></li>
@@ -20,59 +23,157 @@
     </div>
   </header>
 
-  <main class="container">
+  <main>
     <section class="hero">
-      <span class="selo">Atendimento no bairro • Retirada e entrega rápida</span>
-      <h1>Qualidade de bairro, encomenda simples pelo WhatsApp</h1>
-      <p>
-        Pães frescos, itens de empório e cestas por encomenda sem complicação.
-        Veja o catálogo e fale direto com o balcão em poucos toques.
-      </p>
-      <div class="acoes">
-        <a href="produtos.html" class="btn btn-primario">Ver produtos</a>
-        <a
-          href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Vim%20pela%20vitrine%20digital%20do%20Emp%C3%B3rio%20Arauc%C3%A1ria."
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn btn-whats"
-        >
-          Chamar no WhatsApp
-        </a>
+      <div class="container hero-grid">
+        <div class="hero-texto">
+          <span class="selo">✦ Produção local • Encomenda rápida</span>
+          <h1>Sabor de bairro e encomendas diretas pelo WhatsApp</h1>
+          <p>
+            Escolha seus itens favoritos no catálogo, veja os preços com clareza
+            e envie seu pedido pronto em um clique — sem cadastro e sem burocracia.
+          </p>
+          <div class="acoes">
+            <a href="produtos.html" class="btn btn-primario">Explorar catálogo</a>
+            <a
+              href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Vim%20pela%20vitrine%20digital%20do%20Emp%C3%B3rio%20Arauc%C3%A1ria%20e%20gostaria%20de%20fazer%20um%20pedido."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whats"
+            >
+              Chamar no WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-destaque-box" aria-label="Resumo do atendimento">
+          <p class="box-rotulo">Como funciona na prática</p>
+          <ol class="passos-lista">
+            <li><strong>1. Escolha</strong> o item na aba Produtos</li>
+            <li><strong>2. Clique</strong> em pedir no WhatsApp</li>
+            <li><strong>3. Confirme</strong> retirada ou entrega no bairro</li>
+          </ol>
+          <div class="box-rodape">
+            <span>Aberto Ter–Dom</span>
+            <strong>• Resposta rápida</strong>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <section class="destaques">
-      <h2>Destaques do dia</h2>
+    <section class="beneficios">
+      <div class="container grid-beneficios">
+        <div class="beneficio-item">
+          <span class="beneficio-icone" aria-hidden="true">01</span>
+          <div>
+            <h2>Feito no dia</h2>
+            <p>Itens frescos e artesanais com foco em qualidade local.</p>
+          </div>
+        </div>
+        <div class="beneficio-item">
+          <span class="beneficio-icone" aria-hidden="true">02</span>
+          <div>
+            <h2>Pedido sem complicação</h2>
+            <p>Mensagem já montada com nome e valor do produto.</p>
+          </div>
+        </div>
+        <div class="beneficio-item">
+          <span class="beneficio-icone" aria-hidden="true">03</span>
+          <div>
+            <h2>Perto de você</h2>
+            <p>Atendimento direto com quem faz e cuida do balcão.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao container">
+      <div class="secao-topo">
+        <div>
+          <span class="subtitulo-secao">Seleção do dia</span>
+          <h2>Destaques mais pedidos</h2>
+        </div>
+        <a href="produtos.html" class="link-ver-todos">Ver todos os itens →</a>
+      </div>
+
       <div class="grid-cards">
         <article class="card">
+          <div class="card-topo">
+            <span class="tag tag-destaque">Mais pedido</span>
+            <span class="categoria-label">Padaria</span>
+          </div>
           <h3>Pão de Fermentação Natural</h3>
-          <p>Assado todas as manhãs, casca crocante e miolo macio.</p>
-          <span class="preco">R$ 18,00</span>
+          <p>Assado todas as manhãs, casca dourada e crocante e miolo macio (600g).</p>
+          <div class="card-rodape">
+            <span class="preco">R$ 18,00</span>
+            <a
+              href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Quero%20pedir%201x%20P%C3%A3o%20de%20Fermenta%C3%A7%C3%A3o%20Natural%20(R%24%2018%2C00)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whats btn-sm"
+            >
+              Pedir
+            </a>
+          </div>
         </article>
+
         <article class="card">
+          <div class="card-topo">
+            <span class="tag tag-neutro">Artesanal</span>
+            <span class="categoria-label">Empório</span>
+          </div>
           <h3>Café Torrado Local (250g)</h3>
-          <p>Moagem na hora para coador ou prensa francesa.</p>
-          <span class="preco">R$ 24,00</span>
+          <p>Notas suaves de chocolate e caramelo, ideal para coador ou prensa.</p>
+          <div class="card-rodape">
+            <span class="preco">R$ 24,00</span>
+            <a
+              href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Quero%20pedir%201x%20Caf%C3%A9%20Torrado%20Local%20250g%20(R%24%2024%2C00)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whats btn-sm"
+            >
+              Pedir
+            </a>
+          </div>
         </article>
+
         <article class="card">
+          <div class="card-topo">
+            <span class="tag tag-destaque">Combo</span>
+            <span class="categoria-label">Especiais</span>
+          </div>
           <h3>Kit Café da Manhã</h3>
-          <p>Pães, geleia artesanal e queijo colonial para até 3 pessoas.</p>
-          <span class="preco">R$ 49,00</span>
+          <p>Pães frescos, geleia artesanal e queijo colonial para até 3 pessoas.</p>
+          <div class="card-rodape">
+            <span class="preco">R$ 49,00</span>
+            <a
+              href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Quero%20pedir%201x%20Kit%20Caf%C3%A9%20da%20Manh%C3%A3%20(R%24%2049%2C00)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whats btn-sm"
+            >
+              Pedir
+            </a>
+          </div>
         </article>
       </div>
     </section>
   </main>
 
+  <a
+    href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Emp%C3%B3rio%20Arauc%C3%A1ria."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whats-flutuante"
+    aria-label="Falar no WhatsApp"
+  >
+    WhatsApp
+  </a>
+
   <footer class="rodape">
     <div class="container rodape-conteudo">
-      <p>Empório Araucária • Projeto de Extensão Universitária (ODS 8 e 9)</p>
-      <a
-        href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida."
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        WhatsApp (41) 99999-0000
-      </a>
+      <p>Empório Araucária • Projeto de Extensão Universitária (ODS 8, 9 e 11)</p>
+      <a href="sobre.html">Horários e localização</a>
     </div>
   </footer>
 </body>

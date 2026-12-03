@@ -9,7 +9,10 @@
 <body>
   <header class="topo">
     <div class="container topo-conteudo">
-      <a href="index.html" class="marca">Empório Araucária</a>
+      <a href="index.html" class="marca">
+        <span class="marca-icone" aria-hidden="true">EA</span>
+        <span>Empório Araucária</span>
+      </a>
       <nav aria-label="Navegação principal">
         <ul class="menu">
           <li><a href="index.html">Início</a></li>
@@ -20,61 +23,153 @@
     </div>
   </header>
 
-  <main class="container">
+  <main class="container secao">
     <section class="cabecalho-pagina">
-      <h1>Catálogo de Produtos</h1>
-      <p>Clique em pedir para abrir o WhatsApp já com o item selecionado.</p>
+      <span class="subtitulo-secao">Catálogo interativo</span>
+      <h1>Produtos disponíveis para encomenda</h1>
+      <p>
+        Toque em <strong>Pedir no WhatsApp</strong> no item desejado para abrir a
+        conversa já com a mensagem preenchida.
+      </p>
     </section>
 
     <section class="grid-cards">
       <article class="card">
+        <div class="card-topo">
+          <span class="tag tag-destaque">Mais pedido</span>
+          <span class="categoria-label">Padaria</span>
+        </div>
         <h3>Pão de Fermentação Natural</h3>
         <p>Unidade de 600g feita com farinha selecionada e fermentação lenta.</p>
-        <span class="preco">R$ 18,00</span>
-        <a
-          href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Quero%20pedir%201x%20P%C3%A3o%20de%20Fermenta%C3%A7%C3%A3o%20Natural%20(R%24%2018%2C00)."
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn btn-whats btn-sm"
-        >
-          Pedir no WhatsApp
-        </a>
+        <div class="card-rodape">
+          <span class="preco">R$ 18,00</span>
+          <a
+            href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Quero%20pedir%201x%20P%C3%A3o%20de%20Fermenta%C3%A7%C3%A3o%20Natural%20(R%24%2018%2C00)."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whats btn-sm"
+          >
+            Pedir no WhatsApp
+          </a>
+        </div>
       </article>
 
       <article class="card">
+        <div class="card-topo">
+          <span class="tag tag-neutro">Artesanal</span>
+          <span class="categoria-label">Empório</span>
+        </div>
         <h3>Café Torrado Local (250g)</h3>
-        <p>Notas de chocolate e caramelo, ideal para o dia a dia.</p>
-        <span class="preco">R$ 24,00</span>
-        <a
-          href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Quero%20pedir%201x%20Caf%C3%A9%20Torrado%20Local%20250g%20(R%24%2024%2C00)."
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn btn-whats btn-sm"
-        >
-          Pedir no WhatsApp
-        </a>
+        <p>Notas de chocolate e caramelo, moído na hora para o seu método preferido.</p>
+        <div class="card-rodape">
+          <span class="preco">R$ 24,00</span>
+          <a
+            href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Quero%20pedir%201x%20Caf%C3%A9%20Torrado%20Local%20250g%20(R%24%2024%2C00)."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whats btn-sm"
+          >
+            Pedir no WhatsApp
+          </a>
+        </div>
       </article>
 
       <article class="card">
+        <div class="card-topo">
+          <span class="tag tag-neutro">Caseiro</span>
+          <span class="categoria-label">Confeitaria</span>
+        </div>
         <h3>Bolo Caseiro de Fubá</h3>
-        <p>Receita tradicional da casa, fofinho e sem cobertura.</p>
-        <span class="preco">R$ 22,00</span>
-        <a
-          href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Quero%20pedir%201x%20Bolo%20Caseiro%20de%20Fub%C3%A1%20(R%24%2022%2C00)."
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn btn-whats btn-sm"
-        >
-          Pedir no WhatsApp
-        </a>
+        <p>Receita tradicional da casa, fofinho e perfeito para o café da tarde.</p>
+        <div class="card-rodape">
+          <span class="preco">R$ 22,00</span>
+          <a
+            href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Quero%20pedir%201x%20Bolo%20Caseiro%20de%20Fub%C3%A1%20(R%24%2022%2C00)."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whats btn-sm"
+          >
+            Pedir no WhatsApp
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-topo">
+          <span class="tag tag-destaque">Combo</span>
+          <span class="categoria-label">Especiais</span>
+        </div>
+        <h3>Kit Café da Manhã</h3>
+        <p>Pães frescos, geleia artesanal e queijo colonial para até 3 pessoas.</p>
+        <div class="card-rodape">
+          <span class="preco">R$ 49,00</span>
+          <a
+            href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Quero%20pedir%201x%20Kit%20Caf%C3%A9%20da%20Manh%C3%A3%20(R%24%2049%2C00)."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whats btn-sm"
+          >
+            Pedir no WhatsApp
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-topo">
+          <span class="tag tag-neutro">Produtor local</span>
+          <span class="categoria-label">Empório</span>
+        </div>
+        <h3>Geleia Artesanal de Morango</h3>
+        <p>Preparada em pequenos lotes com frutas selecionadas, pote de 240g.</p>
+        <div class="card-rodape">
+          <span class="preco">R$ 19,50</span>
+          <a
+            href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Quero%20pedir%201x%20Geleia%20Artesanal%20de%20Morango%20(R%24%2019%2C50)."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whats btn-sm"
+          >
+            Pedir no WhatsApp
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-topo">
+          <span class="tag tag-neutro">Sob encomenda</span>
+          <span class="categoria-label">Padaria</span>
+        </div>
+        <h3>Pão de Queijo Assado (12 un.)</h3>
+        <p>Quentinho por dentro e levemente tostado por fora, ideal para compartilhar.</p>
+        <div class="card-rodape">
+          <span class="preco">R$ 21,00</span>
+          <a
+            href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Quero%20pedir%201x%20P%C3%A3o%20de%20Queijo%2012%20un.%20(R%24%2021%2C00)."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whats btn-sm"
+          >
+            Pedir no WhatsApp
+          </a>
+        </div>
       </article>
     </section>
   </main>
 
+  <a
+    href="https://wa.me/5541999990000?text=Ol%C3%A1!%20Vim%20pelo%20cat%C3%A1logo%20do%20Emp%C3%B3rio%20Arauc%C3%A1ria."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whats-flutuante"
+    aria-label="Falar no WhatsApp"
+  >
+    WhatsApp
+  </a>
+
   <footer class="rodape">
     <div class="container rodape-conteudo">
-      <p>Empório Araucária • Projeto de Extensão Universitária (ODS 8 e 9)</p>
-      <a href="sobre.html">Horários e endereço</a>
+      <p>Empório Araucária • Projeto de Extensão Universitária (ODS 8, 9 e 11)</p>
+      <a href="sobre.html">Horários e localização</a>
     </div>
   </footer>
 </body>
